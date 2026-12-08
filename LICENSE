@@ -1,4 +1,8 @@
-                    GNU GENERAL PUBLIC LICENSE
+Hi dev, bug report for Build 1.0.2:
+Device: Infinix Hot 12 Play (Unisoc T610 / Mali-G52, Android 11, 4GB RAM)
+Issue: Textures glitched, ground becomes brown, walls become white/shiny, some textures disappear. Game is smooth but graphics broken.
+Settings: 960x540, Driver: OpenGL ES 2 (system driver), Fullscreen OFF
+I tried 800x480 + recheck files but still same. Please fix for Mali-G52. Thanks!                    GNU GENERAL PUBLIC LICENSE
                        Version 3, 29 June 2007
 
  Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>
